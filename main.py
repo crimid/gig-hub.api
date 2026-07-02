@@ -7,7 +7,7 @@ from datetime import datetime
 # STEP 1: CONFIGURATION - UPDATE THIS!
 # ============================================
 # TODO: Replace with YOUR admission number
-ADMISSION_NUMBER = "C027-01-1234/2024"
+ADMISSION_NUMBER = "C027-01-0870/2024"
 
 # ============================================
 # STEP 2: DETERMINE YOUR DATASET (AUTO-CALCULATED)
